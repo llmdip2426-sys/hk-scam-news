@@ -1,63 +1,56 @@
 {
-  "updated_at": "2026-11-30 11:10:32",
+  "updated_at": "2026-12-01 18:27:19",
   "unwire": [
     {
-      "title": "21 名密碼學家成立 CIRG　AI 破解傳聞下首份聲明待發",
-      "link": "https://unwire.hk/2026/11/29/bitcoin-ai-wallet-cirg/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=bitcoin-ai-wallet-cirg",
-      "pubDate": "2026-11-29 15:36:58",
-      "description": "21 名密碼學家組成密碼學事件審查小組（Cryptography Incident Review Group， […]",
+      "title": "日本千葉茂原站進站廣播爆紅 網民以為擴音器壞了",
+      "link": "https://unwire.hk/2026/12/01/japan-chiba-mobara-station-announcement-threads/life-tech/social-network/?utm_source=rss&utm_medium=rss&utm_campaign=japan-chiba-mobara-station-announcement-threads",
+      "pubDate": "2026-12-01 06:06:01",
+      "description": "日本千葉茂原站一段列車進站廣播近日在 Threads 爆紅，語音抖得像快要哭出來，有網民一聽還以為月台擴音器壞 […]",
       "source": "unwire.hk"
     },
     {
-      "title": "中國電信用華為晶片預訓練 Xing4.1-Preview 動用 8,192 顆",
-      "link": "https://unwire.hk/2026/11/29/china-telecom-xing4-1-preview-huawei-ascend-910c/ai/?utm_source=rss&utm_medium=rss&utm_campaign=china-telecom-xing4-1-preview-huawei-ascend-910c",
-      "pubDate": "2026-11-29 15:11:10",
-      "description": "中國電信在美國收緊先進晶片出口限制之際，披露旗下開放權重 AI 模型 Xing4.1-Preview 以 8, […]",
+      "title": "obfuscator.tools 暗藏後門 4 種 PHP 混淆模式全中",
+      "link": "https://unwire.hk/2026/12/01/obfuscator-tools-php-code-obfuscation-backdoor/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=obfuscator-tools-php-code-obfuscation-backdoor",
+      "pubDate": "2026-12-01 05:37:39",
+      "description": "免費網上 PHP 程式碼混淆工具 obfuscator.tools 被資訊保安機構 SANS Internet […]",
       "source": "unwire.hk"
     },
     {
-      "title": "香港 5 間保險公司接連出現保安事故 逾 15.5 萬人次或受影響",
-      "link": "https://unwire.hk/2026/11/29/hong-kong-five-insurers-data-breach-november/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hong-kong-five-insurers-data-breach-november",
-      "pubDate": "2026-11-29 14:48:36",
-      "description": "香港 5 間保險公司在 11 月接連發現系統出現未經授權活動或存取，涉及 OneDegree、蘇黎世保險（香港 […]",
+      "title": "高德地圖回應 App Store 下架 稱審核資料需更新已重新提交",
+      "link": "https://unwire.hk/2026/12/01/amap-china-app-store-delisting-ai-filing/software/ios-app/?utm_source=rss&utm_medium=rss&utm_campaign=amap-china-app-store-delisting-ai-filing",
+      "pubDate": "2026-12-01 05:33:25",
+      "description": "高德地圖回應在中國內地 App Store 無法搜尋一事，稱因 App Store 審核機制變化，提交的審核資 […]",
       "source": "unwire.hk"
     },
     {
-      "title": "iPhone Duo 內屏爆裂或不換機　據報改為優先維修換零件解決問題",
-      "link": "https://unwire.hk/2026/11/29/apple-iphone-duo-cracked-inner-display-repair/mobile-phone/?utm_source=rss&utm_medium=rss&utm_campaign=apple-iphone-duo-cracked-inner-display-repair",
-      "pubDate": "2026-11-29 14:00:22",
-      "description": "Apple 摺疊手機 iPhone Duo 早前有用戶反映內屏爆裂，Apple 當時建議受影響用戶聯絡 AppleCare 換機。不過據報道，隨着維修零件開始供應，Apple Store 及 Apple 授權維修服務供應商現時會優先嘗試修理受影響手機，未必直接更換整部裝置。",
+      "title": "網民買宜家家居傢俬遇假賠償 來電者連訂單編號都知",
+      "link": "https://unwire.hk/2026/12/01/ikea-hong-kong-fake-refund-order-scam/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=ikea-hong-kong-fake-refund-order-scam",
+      "pubDate": "2026-12-01 05:15:10",
+      "description": "有網民在 Threads 分享，指在宜家家居（IKEA）訂購傢俬後接獲假賠償來電，對方能報出姓名、電話、地址及 […]",
       "source": "unwire.hk"
     },
     {
-      "title": "AI 自我改進帶動 Gemini 能力躍升　Google DeepMind 主管稱仍須保留人類監督",
-      "link": "https://unwire.hk/2026/11/29/google-deepmind-gemini-recursive-self-improvement/ai/?utm_source=rss&utm_medium=rss&utm_campaign=google-deepmind-gemini-recursive-self-improvement",
-      "pubDate": "2026-11-29 13:00:19",
-      "description": "Google DeepMind 高級副總裁兼 Google AI 總架構師 Koray Kavukcuoglu 接受訪問時表示，近期 AI 模型能力提升及發布速度加快，與遞迴自我改進（Recursive Self-Improvement，RSI）技術的進展有關。他同時表明，Google 不會完全放棄人類監督，避免失去對超級智能系統的控制。",
+      "title": "樹仁大學兩系統遭入侵 學生部分身份證號碼外洩",
+      "link": "https://unwire.hk/2026/12/01/shue-yan-university-student-admissions-data-breach/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=shue-yan-university-student-admissions-data-breach",
+      "pubDate": "2026-12-01 03:46:34",
+      "description": "香港樹仁大學公布，學生資訊系統及研究院課程入學申請系統在 11 月 30 日遭入侵。學生資訊系統有 227 名 […]",
       "source": "unwire.hk"
     }
   ],
   "scam": [
     {
-      "title": "WhatsApp推預設傳送信息功能　最長提前14天　排定後手機關機仍可發送",
-      "link": "https://news.mingpao.com/ins/%E7%86%B1%E9%BB%9E/article/20261128/s00024/1795774330197/whatsapp%E6%8E%A8%E9%A0%90%E8%A8%AD%E5%82%B3%E9%80%81%E4%BF%A1%E6%81%AF%E5%8A%9F%E8%83%BD-%E6%9C%80%E9%95%B7%E6%8F%90%E5%89%8D14%E5%A4%A9-%E6%8E%92%E5%AE%9A%E5%BE%8C%E6%89%8B%E6%A9%9F%E9%97%9C%E6%A9%9F%E4%BB%8D%E5%8F%AF%E7%99%BC%E9%80%81",
-      "pubDate": "2026-11-28 01:30:00",
-      "description": "WhatsApp推出「排定信息」功能，用戶可預設在10分鐘至14天後的指定時間傳送信息，個人及群組對話均可使用，信息內容可包括文字、相片及影片。新功能將於未來數周在全球推出。",
-      "source": "明報即時"
-    },
-    {
-      "title": "嚴肅跟進小販管理主任涉虛假申報",
-      "link": "https://www.news.gov.hk/chi/2026/11/20261128/20261128_201227_918.html",
-      "pubDate": "2026-11-27 16:00:00",
-      "description": "食物環境衞生署今日表示，有小販管理主任職系人員涉嫌假借參與工會會務之名，以欺詐手段騙取部門批准其暫離工作崗位申請，行為絕對不可接受。由於事件可能涉及刑事罪行，署方已報警。 署方表示，已在不影響警方調查的前提下展開紀律調查，會嚴正處分所有證實違規人員，絕不姑息任何虛假申報或濫用的行為。 食環署又指，暫離工作崗位的安排必須按規定和批准條件執行，包括工會代表在內的所有人員均須遵守適用於全體公務員的紀律和誠信要求。 署方會檢視現行就人員因處理工會事務而暫離工作崗位的申請和管理安排，在不妨礙正常工會活動的同時，確保制度不被濫用。",
+      "title": "國際刑警組織全體大會在香港揭幕",
+      "link": "https://www.news.gov.hk/chi/2026/11/20261130/20261130_203532_972.html",
+      "pubDate": "2026-11-29 16:00:00",
+      "description": "國際刑警組織第94屆全體大會今日在香港揭幕，標誌着一年一度的大會第三次在中國舉行，以及首次在香港召開。為期四日的大會匯聚約740名來自約160個國家的代表，不但促進全球執法機構的合作夥伴關係，也展現香港舉辦大型國際峰會的卓越能力。 行政長官李家超在開幕式上致辭時衷心感謝中央人民政府的信任，以及國際刑警組織的支持和緊密合作，讓這場極為重要的國際盛會得以順利在香港舉行。 他表示，在保安議題上，香港作為超級聯繫人和超級增值人的角色發揮重大優勢。香港定期借調警務人員到國際刑警組織，不僅分享前線行動經驗，更在重要國際平台擔任領導職務，香港警務處也牽頭成立國際反詐騙平台「FRONTIER+」。 李家超又指",
       "source": "政府新聞網-主要"
     },
     {
-      "title": "個人資料外泄Q&amp;A｜康體通、八達通中招　方保僑教市民4招自救",
-      "link": "https://news.mingpao.com/ins/%E7%86%B1%E9%BB%9E/article/20261127/s00024/1795776659628/%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84q-a-%E5%BA%B7%E9%AB%94%E9%80%9A-%E5%85%AB%E9%81%94%E9%80%9A%E4%B8%AD%E6%8B%9B-%E6%96%B9%E4%BF%9D%E5%83%91%E6%95%99%E5%B8%82%E6%B0%914%E6%8B%9B%E8%87%AA%E6%95%91",
-      "pubDate": "2026-11-27 12:08:25",
-      "description": "本港近月發生多宗網絡安全事故，不論政府應用程式「SmartPLAY康體通」，抑或八達通、多間連鎖商戶及航空公司等，都發生個人資料外泄事件。為何近期本港個人資料外泄事故頻生？市民面對個人資料外泄風險又可如何自救？明報電子平台組訪問香港資訊科技商會榮譽會長方保僑，另整合警務處「守網者」資訊，以Q&amp;A形式解答個人資料外泄相關問題。",
-      "source": "明報即時"
+      "title": "國際刑警組織全體大會明在港揭幕",
+      "link": "https://www.news.gov.hk/chi/2026/11/20261129/20261129_191455_567.html",
+      "pubDate": "2026-11-28 16:00:00",
+      "description": "國際刑警組織第94屆全體大會明日至星期四在香港舉行，全球逾160個成員的警務部門領導人參與，共同探討如何更有效打擊犯罪、應對全球安全、提高警務能力等議題。 國際刑警組織能力建設與創新執行總監武英今日向傳媒表示，國際刑警組織全體大會是全球規模最大的警務執法部門領導人年度會晤，會上會通過年度工作計劃與預算安排，共同研究如何提升警務能力，便利全球各地執法警務部門更有效打擊犯罪，維護安全。 她指出，國際刑警組織的宗旨是連接並賦能全球執法部門、共同守護世界安全。",
+      "source": "政府新聞網-治安"
     },
     {
       "title": "康體通遭黑客非法進入",
@@ -71,6 +64,13 @@
       "link": "https://www.news.gov.hk/chi/2026/11/20261127/20261127_113739_583.html",
       "pubDate": "2026-11-26 16:00:00",
       "description": "《2026年成文法（雜項規定）條例》和修訂法院規則的附屬法例今日刊憲，成為香港法律，香港特區法律適應化的修改工作正式完成，較原定計劃，即本屆政府任期結束前提早七個月完成。 相關附屬法例包括《2026年高等法院規則（修訂）（第3號）規則》、《2026年高等法院費用（修訂）規則》、《2026年區域法院規則（修訂）（第3號）規則》。 法律適應化修改工作是指對在緊接1997年7月1日之前屬有效並已被採用為香港特區法律的原有法律作出修訂，以使它們符合《基本法》和切合香港作為中華人民共和國特別行政區的地位，並且無須再依靠香港法例《釋義及通則條例》的替換原則或其他適用的法律解釋原則，便能切實反映和符合全國人",
+      "source": "政府新聞網-治安"
+    },
+    {
+      "title": "大灣區法律部門聯席會議舉行",
+      "link": "https://www.news.gov.hk/chi/2026/11/20261125/20261125_184527_288.html",
+      "pubDate": "2026-11-24 16:00:00",
+      "description": "律政司副司長張國鈞今日率領代表團到澳門，出席第八次粵港澳大灣區法律部門聯席會議，與廣東省司法廳廳長陳旭東、澳門特別行政區政府行政法務司司長黃少澤深入交流，共同推進粵港澳大灣區法治建設。 會上，粵港澳三地法律部門代表就調解、仲裁、立法協作和法律人才培養等多個議題深入討論，並在構建和推廣灣區標準上取得階段性成果，進一步加強機制對接和規則銜接的工作。 三地正式設立粵港澳大灣區仲裁及調解灣區標準推廣平台，首批十多家仲調機構加入，將與聯席會議緊密合作，共同推廣相關灣區標準，同時收集業界和用家的意見，促進三地仲調機制銜接，並持續完善相關標準。 張國鈞表示，推廣平台成立後，灣區仲調標準的機制將更加全面，涵蓋",
       "source": "政府新聞網-治安"
     }
   ],
