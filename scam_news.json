@@ -1,55 +1,62 @@
 {
-  "updated_at": "2026-12-07 11:03:13",
+  "updated_at": "2026-12-08 15:26:54",
   "unwire": [
     {
-      "title": "浸會醫院資料遭未授權存取 涉及姓名、電話及通訊地址",
-      "link": "https://unwire.hk/2026/12/06/hong-kong-baptist-hospital-website-data-breach/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hong-kong-baptist-hospital-website-data-breach",
-      "pubDate": "2026-12-06 14:26:21",
-      "description": "香港浸信會醫院（2019 年資料圖片）；攝影：維基百科用戶-Wpcpey／Wikimedia Commons， […]",
+      "title": "高德地圖推 iPhone Duo 分屏導航 左看車道右看路況",
+      "link": "https://unwire.hk/2026/12/08/amap-iphone-duo-split-screen-navigation/software/iphone-app/?utm_source=rss&utm_medium=rss&utm_campaign=amap-iphone-duo-split-screen-navigation",
+      "pubDate": "2026-12-08 02:00:00",
+      "description": "高德地圖在官方微博宣布，為摺疊手機 iPhone Duo 推出分屏導航。用戶展開手機後，可在同一個畫面查看車道 […]",
       "source": "unwire.hk"
     },
     {
-      "title": "iPhone 18 傳量產推遲至明年 1 月　記憶體加價及 Apple CEO 決策成疑",
-      "link": "https://unwire.hk/2026/12/06/iphone-18-production-delay-memory-costs/mobile-phone/?utm_source=rss&utm_medium=rss&utm_campaign=iphone-18-production-delay-memory-costs",
-      "pubDate": "2026-12-06 14:00:21",
-      "description": "Apple iPhone 18 標準版量產時間據傳再度推遲，微博爆料者「定焦數碼」指記憶體價格上升及 Apple 行政總裁 John Ternus 的策略決定均有影響。早前消息指 iPhone 18 及 iPhone 18e 量產延至 2027 年 1 月，Apple 尚未證實相關消息。",
+      "title": "漫威總裁稱《復仇者聯盟 5》沒用 AI 製作 未排除日後用於創作",
+      "link": "https://unwire.hk/2026/12/08/marvel-avengers-doomsday-kevin-feige-ai/movie-2/?utm_source=rss&utm_medium=rss&utm_campaign=marvel-avengers-doomsday-kevin-feige-ai",
+      "pubDate": "2026-12-08 01:03:00",
+      "description": "據報漫威影業（Marvel Studios）總裁費奇（Kevin Feige）表示，《復仇者聯盟 5：毀滅之日 […]",
       "source": "unwire.hk"
     },
     {
-      "title": "NASA 前承辦商偷月球車車輪　價值逾 31 萬港元竟放 Facebook 賣",
-      "link": "https://unwire.hk/2026/12/06/nasa-viper-rover-wheel-theft-facebook-marketplace/fun-tech/?utm_source=rss&utm_medium=rss&utm_campaign=nasa-viper-rover-wheel-theft-facebook-marketplace",
-      "pubDate": "2026-12-06 13:00:24",
-      "description": "美國太空總署（NASA）一名前承辦商承認偷取月球探測車 VIPER 計劃的車輪，並於 Facebook Marketplace 放售。美國司法部 12 月 3 日公布，車輪估值逾 40,000 美元（約港幣 31.2 萬元），涉案男子當時僅叫價 2,000 美元（約港幣 HK$15,600）。",
+      "title": "Anthropic CEO 有條件撐全球停研 AI 須中國參與兼可核實",
+      "link": "https://unwire.hk/2026/12/08/anthropic-ceo-ai-pause-china-global-slowdown/ai/?utm_source=rss&utm_medium=rss&utm_campaign=anthropic-ceo-ai-pause-china-global-slowdown",
+      "pubDate": "2026-12-07 16:21:23",
+      "description": "Anthropic 行政總裁 Dario Amodei 近日在 X 重申，只有在中國也參與、而且各方履約可核實 […]",
       "source": "unwire.hk"
     },
     {
-      "title": "Steam 取消明年 2 月新品節　遊戲審核積壓打亂獨立開發者計劃",
-      "link": "https://unwire.hk/2026/12/06/steam-next-fest-february-2027-canceled-indie-developers/game-channel/?utm_source=rss&utm_medium=rss&utm_campaign=steam-next-fest-february-2027-canceled-indie-developers",
-      "pubDate": "2026-12-06 12:00:24",
-      "description": "Valve 宣布取消原定 2027 年 2 月舉行的 Steam Next Fest 遊戲新品節，原因包括新遊戲及相關內容大增，令審核程序出現延誤。多名獨立遊戲開發者原本圍繞活動制定發售及宣傳計劃，現須重新安排。",
+      "title": "IKEA 購物後接可疑來電 2 名顧客稱對方講得出訂單資料",
+      "link": "https://unwire.hk/2026/12/07/ikea-hong-kong-order-scam-calls/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=ikea-hong-kong-order-scam-calls",
+      "pubDate": "2026-12-07 15:52:49",
+      "description": "IKEA 香港再有至少 2 名顧客在 Threads 表示，購物後接獲可疑電話，來電者能說出所購貨品或訂單資料 […]",
       "source": "unwire.hk"
     },
     {
-      "title": "YouTube 全 AI 生成歌曲不再分訂閱收益　新工具偵測冒認歌手聲線",
-      "link": "https://unwire.hk/2026/12/06/youtube-ai-music-subscription-revenue-vocal-detection/ai/?utm_source=rss&utm_medium=rss&utm_campaign=youtube-ai-music-subscription-revenue-vocal-detection",
-      "pubDate": "2026-12-06 11:00:25",
-      "description": "YouTube 於 12 月 4 日公布音樂收益新措施，正逐步將完全由人工智能（AI）生成的歌曲剔出訂閱收益分配機制，涉及 YouTube 及 YouTube Music。官方同時推出偵測 AI 模仿歌手聲線的工具，並調整推薦機制，減少低質素 AI 音樂傳播。",
+      "title": "Tesla 終止與 SpaceX 合併談判 估值等條款未達共識",
+      "link": "https://unwire.hk/2026/12/07/tesla-spacex-merger-talks-end/life-tech/auto/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-spacex-merger-talks-end",
+      "pubDate": "2026-12-07 14:03:54",
+      "description": "Tesla 向美國證券交易委員會提交文件，指研究合併的委員會未能就估值等條款達成共識，已終止與 SpaceX  […]",
       "source": "unwire.hk"
     }
   ],
   "scam": [
     {
+      "title": "私隱專員公署發布使用社媒新指引　呼籲慎用AI智能體",
+      "link": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261208/s00001/1796708410398/%E7%A7%81%E9%9A%B1%E5%B0%88%E5%93%A1%E5%85%AC%E7%BD%B2%E7%99%BC%E5%B8%83%E4%BD%BF%E7%94%A8%E7%A4%BE%E5%AA%92%E6%96%B0%E6%8C%87%E5%BC%95-%E5%91%BC%E7%B1%B2%E6%85%8E%E7%94%A8ai%E6%99%BA%E8%83%BD%E9%AB%94",
+      "pubDate": "2026-12-08 05:40:01",
+      "description": "近期接連發生資料外泄事故，私隱專員公署今日（8日）發布新版《保障個人資料私隱 — 使用社交媒體及即時通訊軟件的指引》，闡述使用社交媒體所涉及的個人資料私隱風險，並向用戶提供建議，包括如何避免社交媒體帳戶遭到騎劫、使用連接「AI智能體」的社交媒體時應注意的事項等。",
+      "source": "明報即時港聞"
+    },
+    {
+      "title": "日語試涉集體作弊 微耳機聽答案 賣家小紅書3萬元兜售 稱考取N1「萬無一失」",
+      "link": "https://news.mingpao.com/pns/%E8%A6%81%E8%81%9E/article/20261208/s00001/1796665639932/%E6%97%A5%E8%AA%9E%E8%A9%A6%E6%B6%89%E9%9B%86%E9%AB%94%E4%BD%9C%E5%BC%8A-%E5%BE%AE%E8%80%B3%E6%A9%9F%E8%81%BD%E7%AD%94%E6%A1%88-%E8%B3%A3%E5%AE%B6%E5%B0%8F%E7%B4%85%E6%9B%B83%E8%90%AC%E5%85%83%E5%85%9C%E5%94%AE-%E7%A8%B1%E8%80%83%E5%8F%96n1%E3%80%8C%E8%90%AC%E7%84%A1%E4%B8%80%E5%A4%B1%E3%80%8D",
+      "pubDate": "2026-12-07 20:30:00",
+      "description": "【明報專訊】國際日語考試「日本語能力試驗」（JLPT）前日（6日）舉行，香港區試場發生懷疑集體作弊，有考生應考時戴着微型耳機聽取答案。有考生向本報表示，目擊在聆聽卷考試時，有考生當場被揭穿後從耳內取出微細物件，而協辦港區考試的「香港日本語教育研究會」昨日亦證實正調查作弊事件，並已跟日本的主辦方聯絡。日本駐港總領事館表明知悉事件。事件曝光後，本報昨發現仍有「小紅書」用戶以3萬元人民幣兜售微型作弊耳機，並聲稱只需在座位等待聽答案，形容萬無一失。有大律師稱購儀器作弊或干犯串謀詐騙。",
+      "source": "明報港聞"
+    },
+    {
       "title": "跟進紀律程序 「蛇王」13人須報到 食環袁旭健：工會事務加強審批",
       "link": "https://news.mingpao.com/pns/%E8%A6%81%E8%81%9E/article/20261207/s00001/1796580410236/%E8%B7%9F%E9%80%B2%E7%B4%80%E5%BE%8B%E7%A8%8B%E5%BA%8F-%E3%80%8C%E8%9B%87%E7%8E%8B%E3%80%8D13%E4%BA%BA%E9%A0%88%E5%A0%B1%E5%88%B0-%E9%A3%9F%E7%92%B0%E8%A2%81%E6%97%AD%E5%81%A5-%E5%B7%A5%E6%9C%83%E4%BA%8B%E5%8B%99%E5%8A%A0%E5%BC%B7%E5%AF%A9%E6%89%B9",
       "pubDate": "2026-12-06 20:30:00",
       "description": "【明報專訊】13名食環署小販管理職系人員涉以參與工會事務為名偷懶及處理私事，日前被警方以串謀詐騙拘捕，並被即時停職，扣起一半薪酬。食環署長袁旭健昨日在一個電台節目表示，13人停職期間仍受署方管理，會要求他們報到，方便跟進後續正式紀律程序，但強調不會因事件過分干預工會正常事務。",
-      "source": "明報港聞"
-    },
-    {
-      "title": "28Hse登假租盤廣告 地產經紀操控呃港漂",
-      "link": "https://news.mingpao.com/pns/%E8%A6%81%E8%81%9E/article/20261206/s00001/1796493378234/28hse%E7%99%BB%E5%81%87%E7%A7%9F%E7%9B%A4%E5%BB%A3%E5%91%8A-%E5%9C%B0%E7%94%A2%E7%B6%93%E7%B4%80%E6%93%8D%E6%8E%A7%E5%91%83%E6%B8%AF%E6%BC%82",
-      "pubDate": "2026-12-05 20:30:00",
-      "description": "【明報專訊】警方搗破一個專門以租屋詐騙「港漂」學生的犯罪集團，前日拘捕兩女子，涉嫌以欺騙手段取得財產及洗黑錢。根據調查，集團由一名持牌地產經紀牽頭，在租屋網站刊登虛假租盤，再操控成員在社交平台發布，以低於市價租金騙取「港漂」租金及按金。警方相信集團自11月起運作，涉及8宗案件，至少10人共被騙約15萬元。警方正循資料追緝包括地產經紀等3人。",
       "source": "明報港聞"
     },
     {
@@ -60,17 +67,10 @@
       "source": "政府新聞網-治安"
     },
     {
-      "title": "徵心製造 協作有道",
-      "link": "https://www.news.gov.hk/chi/2026/12/20261204/20261204_125850_629.html",
+      "title": "譴責所謂中國人權狀況聯合聲明",
+      "link": "https://www.news.gov.hk/chi/2026/12/20261206/20261206_193528_435.html",
       "pubDate": "2026-12-05 16:00:00",
-      "description": "「市民願意支持和購買我們的產品，這份認可，對我來說是很大的鼓勵，讓我知道自己仍有能力貢獻社會。」 還押在囚人士阿忠（化名）在赤柱監獄的三維產品創意設計工場工作，主要負責三維圖像設計、操作三維打印機，以及檢查製成品的品質。 他說，加入工場、製作產品，讓他重拾自信。 與時並進  重拾自信 懲教署一直透過「徵心製造」品牌，公開發售在囚人士製作的產品，所得款項在扣除必要開支後，會全數捐贈予不同本地註冊慈善機構，既能讓在囚人士學習實用技能，也可讓他們以雙手回饋社會。 部門更與時俱進，早前與理工大學簽訂合作備忘錄，採用理大研發的專利技術，將咖啡渣升級再造成三維打印物料，並在赤柱監獄設立首個三維設計工場。 ",
-      "source": "政府新聞網-治安"
-    },
-    {
-      "title": "AI城市大腦系統工作組首次開會",
-      "link": "https://www.news.gov.hk/chi/2026/12/20261204/20261204_171022_373.html",
-      "pubDate": "2026-12-03 16:00:00",
-      "description": "政務司司長陳國基今日主持AI城市大腦系統工作組首次會議。他表示，構建AI城市大腦系統的目的，是以人工智能全面提升城市管理和應急應變效能。 陳國基在會上指出，透過跨部門數據互聯互通和大數據分析，能讓不同部門掌握更多和更準確的實時資訊，更早辨識和預警風險以提前應對部署，加強跨部門應對極端天氣和重大事件等情況。 系統的首階段建設將以保安局緊急事故監察及支援中心為應用場景，目標是在明年風季來臨前推出以極端天氣為行動主題的主要操作介面，並在2028年第一季完成首階段系統建設，以及在同年第三季優先完成接駁1823與應急相關的系統數據。 陳國基在會上指示各相關政策局和部門全力以赴，在數據互通、技術對接、資源",
+      "description": "美國等國發表所謂中國人權狀況聯合聲明，以失實和偏頗的言論，污衊抹黑香港特區維護國家安全及保障人權方面的情況，特區政府今日對此表示強烈譴責，必須嚴厲直斥其非。 特區政府再次強烈敦促美國等國認清事實，遵從國際法和國際關係的基本準則，立即停止干涉純屬中國內政的香港事務。　　特區政府強調，香港特區是中華人民共和國不可分離的部分，在「一國兩制」下是一個享有高度自治權、直轄於中央人民政府的地方行政區域。「一國兩制」以《憲法》和《基本法》為法律依據實施，為基本權利和自由提供憲制上的保證，包括法律面前一律平等的權利保證，更在法治和獨立司法權之下得以鞏固。 特區政府表示，堅定維護香港市民受到法律保障的權利和自由",
       "source": "政府新聞網-治安"
     }
   ],
