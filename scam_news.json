@@ -1,50 +1,43 @@
 {
-  "updated_at": "2026-12-08 15:26:54",
+  "updated_at": "2026-12-09 14:29:38",
   "unwire": [
     {
-      "title": "高德地圖推 iPhone Duo 分屏導航 左看車道右看路況",
-      "link": "https://unwire.hk/2026/12/08/amap-iphone-duo-split-screen-navigation/software/iphone-app/?utm_source=rss&utm_medium=rss&utm_campaign=amap-iphone-duo-split-screen-navigation",
-      "pubDate": "2026-12-08 02:00:00",
-      "description": "高德地圖在官方微博宣布，為摺疊手機 iPhone Duo 推出分屏導航。用戶展開手機後，可在同一個畫面查看車道 […]",
+      "title": "WhatsApp 開始推詐騙警示 陌生訊息疑涉騙即暫停對話",
+      "link": "https://unwire.hk/2026/12/09/whatsapp-scam-alert-pauses-suspicious-chats/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=whatsapp-scam-alert-pauses-suspicious-chats",
+      "pubDate": "2026-12-09 02:15:00",
+      "description": "WhatsApp 開始推出可選的詐騙警示功能 Scam Alert，偵測到陌生人傳來的訊息可能涉及詐騙時，會暫 […]",
       "source": "unwire.hk"
     },
     {
-      "title": "漫威總裁稱《復仇者聯盟 5》沒用 AI 製作 未排除日後用於創作",
-      "link": "https://unwire.hk/2026/12/08/marvel-avengers-doomsday-kevin-feige-ai/movie-2/?utm_source=rss&utm_medium=rss&utm_campaign=marvel-avengers-doomsday-kevin-feige-ai",
-      "pubDate": "2026-12-08 01:03:00",
-      "description": "據報漫威影業（Marvel Studios）總裁費奇（Kevin Feige）表示，《復仇者聯盟 5：毀滅之日 […]",
+      "title": "英國提交未滿 16 歲社交帳戶禁令 2027 年 5 月 26 日生效",
+      "link": "https://unwire.hk/2026/12/09/uk-under-16-social-media-ban/life-tech/social-network/?utm_source=rss&utm_medium=rss&utm_campaign=uk-under-16-social-media-ban",
+      "pubDate": "2026-12-09 02:00:00",
+      "description": "英國政府向國會提交規例，禁止 16 歲以下人士持有社交媒體帳戶，禁令將於 2027 年 5 月 26 日生效。 […]",
       "source": "unwire.hk"
     },
     {
-      "title": "Anthropic CEO 有條件撐全球停研 AI 須中國參與兼可核實",
-      "link": "https://unwire.hk/2026/12/08/anthropic-ceo-ai-pause-china-global-slowdown/ai/?utm_source=rss&utm_medium=rss&utm_campaign=anthropic-ceo-ai-pause-china-global-slowdown",
-      "pubDate": "2026-12-07 16:21:23",
-      "description": "Anthropic 行政總裁 Dario Amodei 近日在 X 重申，只有在中國也參與、而且各方履約可核實 […]",
+      "title": "Google 推出 Nano Banana 3 圖片拆成圖層逐件修改",
+      "link": "https://unwire.hk/2026/12/09/google-nano-banana-3-image-layer-editing/ai/?utm_source=rss&utm_medium=rss&utm_campaign=google-nano-banana-3-image-layer-editing",
+      "pubDate": "2026-12-09 01:40:00",
+      "description": "Google 推出圖像模型 Nano Banana 3，可將一張平面圖片拆成背景、物件和文字圖層，讓用戶逐件修 […]",
       "source": "unwire.hk"
     },
     {
-      "title": "IKEA 購物後接可疑來電 2 名顧客稱對方講得出訂單資料",
-      "link": "https://unwire.hk/2026/12/07/ikea-hong-kong-order-scam-calls/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=ikea-hong-kong-order-scam-calls",
-      "pubDate": "2026-12-07 15:52:49",
-      "description": "IKEA 香港再有至少 2 名顧客在 Threads 表示，購物後接獲可疑電話，來電者能說出所購貨品或訂單資料 […]",
+      "title": "《GTA 6》毋須主機也能玩 Samsung 智能電視支援雲端串流",
+      "link": "https://unwire.hk/2026/12/09/gta-6-samsung-smart-tv-xbox-cloud-streaming/game-channel/?utm_source=rss&utm_medium=rss&utm_campaign=gta-6-samsung-smart-tv-xbox-cloud-streaming",
+      "pubDate": "2026-12-09 01:22:37",
+      "description": "Xbox 宣布，《GTA 6》（Grand Theft Auto VI）現可在指定 Samsung 智能電視透 […]",
       "source": "unwire.hk"
     },
     {
-      "title": "Tesla 終止與 SpaceX 合併談判 估值等條款未達共識",
-      "link": "https://unwire.hk/2026/12/07/tesla-spacex-merger-talks-end/life-tech/auto/?utm_source=rss&utm_medium=rss&utm_campaign=tesla-spacex-merger-talks-end",
-      "pubDate": "2026-12-07 14:03:54",
-      "description": "Tesla 向美國證券交易委員會提交文件，指研究合併的委員會未能就估值等條款達成共識，已終止與 SpaceX  […]",
+      "title": "Xendroid+ 模擬 Xbox 360 實測 8 Elite 掌機跑到《GTA 5》",
+      "link": "https://unwire.hk/2026/12/09/xendroid-xbox-360-android-gta-5/game-channel/?utm_source=rss&utm_medium=rss&utm_campaign=xendroid-xbox-360-android-gta-5",
+      "pubDate": "2026-12-09 01:03:00",
+      "description": "開源 Xbox 360 模擬器 Xendroid+ 0.4.0 據報由 YouTube 頻道 Retro Ga […]",
       "source": "unwire.hk"
     }
   ],
   "scam": [
-    {
-      "title": "私隱專員公署發布使用社媒新指引　呼籲慎用AI智能體",
-      "link": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261208/s00001/1796708410398/%E7%A7%81%E9%9A%B1%E5%B0%88%E5%93%A1%E5%85%AC%E7%BD%B2%E7%99%BC%E5%B8%83%E4%BD%BF%E7%94%A8%E7%A4%BE%E5%AA%92%E6%96%B0%E6%8C%87%E5%BC%95-%E5%91%BC%E7%B1%B2%E6%85%8E%E7%94%A8ai%E6%99%BA%E8%83%BD%E9%AB%94",
-      "pubDate": "2026-12-08 05:40:01",
-      "description": "近期接連發生資料外泄事故，私隱專員公署今日（8日）發布新版《保障個人資料私隱 — 使用社交媒體及即時通訊軟件的指引》，闡述使用社交媒體所涉及的個人資料私隱風險，並向用戶提供建議，包括如何避免社交媒體帳戶遭到騎劫、使用連接「AI智能體」的社交媒體時應注意的事項等。",
-      "source": "明報即時港聞"
-    },
     {
       "title": "日語試涉集體作弊 微耳機聽答案 賣家小紅書3萬元兜售 稱考取N1「萬無一失」",
       "link": "https://news.mingpao.com/pns/%E8%A6%81%E8%81%9E/article/20261208/s00001/1796665639932/%E6%97%A5%E8%AA%9E%E8%A9%A6%E6%B6%89%E9%9B%86%E9%AB%94%E4%BD%9C%E5%BC%8A-%E5%BE%AE%E8%80%B3%E6%A9%9F%E8%81%BD%E7%AD%94%E6%A1%88-%E8%B3%A3%E5%AE%B6%E5%B0%8F%E7%B4%85%E6%9B%B83%E8%90%AC%E5%85%83%E5%85%9C%E5%94%AE-%E7%A8%B1%E8%80%83%E5%8F%96n1%E3%80%8C%E8%90%AC%E7%84%A1%E4%B8%80%E5%A4%B1%E3%80%8D",
@@ -53,17 +46,17 @@
       "source": "明報港聞"
     },
     {
-      "title": "跟進紀律程序 「蛇王」13人須報到 食環袁旭健：工會事務加強審批",
-      "link": "https://news.mingpao.com/pns/%E8%A6%81%E8%81%9E/article/20261207/s00001/1796580410236/%E8%B7%9F%E9%80%B2%E7%B4%80%E5%BE%8B%E7%A8%8B%E5%BA%8F-%E3%80%8C%E8%9B%87%E7%8E%8B%E3%80%8D13%E4%BA%BA%E9%A0%88%E5%A0%B1%E5%88%B0-%E9%A3%9F%E7%92%B0%E8%A2%81%E6%97%AD%E5%81%A5-%E5%B7%A5%E6%9C%83%E4%BA%8B%E5%8B%99%E5%8A%A0%E5%BC%B7%E5%AF%A9%E6%89%B9",
-      "pubDate": "2026-12-06 20:30:00",
-      "description": "【明報專訊】13名食環署小販管理職系人員涉以參與工會事務為名偷懶及處理私事，日前被警方以串謀詐騙拘捕，並被即時停職，扣起一半薪酬。食環署長袁旭健昨日在一個電台節目表示，13人停職期間仍受署方管理，會要求他們報到，方便跟進後續正式紀律程序，但強調不會因事件過分干預工會正常事務。",
-      "source": "明報港聞"
+      "title": "資料外泄｜盤點過去3個月機構資料外泄一覽　專家教4招自保",
+      "link": "https://news.mingpao.com/ins/%E7%86%B1%E9%BB%9E/article/20261207/s00024/1796614320461/%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84-%E7%9B%A4%E9%BB%9E%E9%81%8E%E5%8E%BB3%E5%80%8B%E6%9C%88%E6%A9%9F%E6%A7%8B%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84%E4%B8%80%E8%A6%BD-%E5%B0%88%E5%AE%B6%E6%95%994%E6%8B%9B%E8%87%AA%E4%BF%9D",
+      "pubDate": "2026-12-07 07:05:21",
+      "description": "近期接連發生大型網絡安全及個人資料外泄事故。電子平台組整理過去三個月公私營機構資料外泄個案，除了政府部門、公營機構、醫療、保險以至大專院校均「中招」，讀者可留意以往有否向這些公司或機構提供自己的資料，若有就要提高警惕，怎樣可以防止受騙。本文亦綜合警務處網絡安全及科技罪案調查組(CSTCB)、私隱專員公署及資訊保安專家的分析，教市民自保貼士。",
+      "source": "明報即時"
     },
     {
-      "title": "全球追捕行動拘21名國際通緝犯",
-      "link": "https://www.news.gov.hk/chi/2026/12/20261202/20261202_172220_867.html",
-      "pubDate": "2026-12-01 16:00:00",
-      "description": "國際刑警組織今日公布，針對國際通緝犯的全球行動INFRA PRIME成功拘捕21人，並鎖定另外24人的行蹤。 今年9月，來自57個國家的70多名執法人員在國際刑警組織位於法國里昂的總部會面，協調追緝紅色通緝令上的國際通緝犯，相關罪行包括謀殺、兒童性虐待、強姦、綁架、有組織犯罪、販毒和大規模金融詐騙。 國際刑警組織逃犯支持調查分局助理局長吳小羽今日在香港舉行的記者會上表示，INFRA模式實施以來共開展50多項行動，逾四成案件已成功逮捕或確認逃犯下落。 她指，這種模式有效加強對逃犯調查的相互支援，優勢主要在於可透過國際刑警組織連結不同國家和司法區域的警方，實時交流情報，進行邊境管控等。",
+      "title": "香港白俄羅斯簽署法律協助協定",
+      "link": "https://www.news.gov.hk/chi/2026/12/20261207/20261207_203939_565.html",
+      "pubDate": "2026-12-06 16:00:00",
+      "description": "署理保安局局長卓孝業與白俄羅斯共和國司法部副部長Stepuro Irina今日分別代表香港和白俄羅斯，簽署關於刑事事宜相互法律協助的雙邊協定。 這份協定載有國際上同類協定的主要條款和保障，所涵蓋的協助包括辨認和追尋有關的人、送達文件、取得證據、執行搜查和檢取的請求、提供資料、沒收犯罪得益等。 根據《基本法》，在中央人民政府授權下，特區政府可與外國就司法互助關係作出適當安排。 卓孝業在簽署儀式上說，香港一直不遺餘力，加強雙邊合作，與現有國際機制相輔相成，提升雙方將違法分子繩之於法的整體能力。今日簽訂的刑事事宜相互法律協助協定，標誌兩地在司法合作方面邁出重要一步。",
       "source": "政府新聞網-治安"
     },
     {
@@ -71,6 +64,13 @@
       "link": "https://www.news.gov.hk/chi/2026/12/20261206/20261206_193528_435.html",
       "pubDate": "2026-12-05 16:00:00",
       "description": "美國等國發表所謂中國人權狀況聯合聲明，以失實和偏頗的言論，污衊抹黑香港特區維護國家安全及保障人權方面的情況，特區政府今日對此表示強烈譴責，必須嚴厲直斥其非。 特區政府再次強烈敦促美國等國認清事實，遵從國際法和國際關係的基本準則，立即停止干涉純屬中國內政的香港事務。　　特區政府強調，香港特區是中華人民共和國不可分離的部分，在「一國兩制」下是一個享有高度自治權、直轄於中央人民政府的地方行政區域。「一國兩制」以《憲法》和《基本法》為法律依據實施，為基本權利和自由提供憲制上的保證，包括法律面前一律平等的權利保證，更在法治和獨立司法權之下得以鞏固。 特區政府表示，堅定維護香港市民受到法律保障的權利和自由",
+      "source": "政府新聞網-治安"
+    },
+    {
+      "title": "徵心製造 協作有道",
+      "link": "https://www.news.gov.hk/chi/2026/12/20261204/20261204_125850_629.html",
+      "pubDate": "2026-12-05 16:00:00",
+      "description": "「市民願意支持和購買我們的產品，這份認可，對我來說是很大的鼓勵，讓我知道自己仍有能力貢獻社會。」 還押在囚人士阿忠（化名）在赤柱監獄的三維產品創意設計工場工作，主要負責三維圖像設計、操作三維打印機，以及檢查製成品的品質。 他說，加入工場、製作產品，讓他重拾自信。 與時並進  重拾自信 懲教署一直透過「徵心製造」品牌，公開發售在囚人士製作的產品，所得款項在扣除必要開支後，會全數捐贈予不同本地註冊慈善機構，既能讓在囚人士學習實用技能，也可讓他們以雙手回饋社會。 部門更與時俱進，早前與理工大學簽訂合作備忘錄，採用理大研發的專利技術，將咖啡渣升級再造成三維打印物料，並在赤柱監獄設立首個三維設計工場。 ",
       "source": "政府新聞網-治安"
     }
   ],
