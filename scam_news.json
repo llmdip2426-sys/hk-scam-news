@@ -1,43 +1,50 @@
 {
-  "updated_at": "2026-12-13 17:28:31",
+  "updated_at": "2026-12-14 17:52:41",
   "unwire": [
     {
-      "title": "研究員揭 6 國入境系統漏洞 數百萬份旅客紀錄曾暴露",
-      "link": "https://unwire.hk/2026/12/13/six-countries-border-systems-passport-data-exposure/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=six-countries-border-systems-passport-data-exposure",
-      "pubDate": "2026-12-13 04:57:44",
-      "description": "美國資訊保安研究員 Eaton Zveare 公布 6 國入境系統的保安漏洞，指數百萬份旅客紀錄曾可被未獲授權 […]",
+      "title": "Azure、Meta 同日故障　Meta 是 Azure 大客戶　兩宗事故有何關係？",
+      "link": "https://unwire.hk/2026/12/14/azure-meta-outages-cloud-connection/life-tech/social-network/?utm_source=rss&utm_medium=rss&utm_campaign=azure-meta-outages-cloud-connection",
+      "pubDate": "2026-12-14 05:24:36",
+      "description": "Microsoft Azure 今日（12 月 14 日）凌晨起多個地區的雲端儲存服務出現故障，中午 Face […]",
       "source": "unwire.hk"
     },
     {
-      "title": "OpenAI、Mazda 用 4 隊 AI 改車 CX-5 模擬減阻 9.3%",
-      "link": "https://unwire.hk/2026/12/13/openai-mazda-ai-car-design/life-tech/auto/?utm_source=rss&utm_medium=rss&utm_campaign=openai-mazda-ai-car-design",
-      "pubDate": "2026-12-13 02:00:00",
-      "description": "OpenAI 公開與 Mazda 以 AI 設計汽車的案例，指在 Codex 運行的 Astra 設計出的 c […]",
+      "title": "iOS 28 傳大改多工處理介面   Apple 或加入浮動視窗與新切換手勢",
+      "link": "https://unwire.hk/2026/12/14/ios-28-macos-28-multitasking-changes-rumor/software/ios-app/?utm_source=rss&utm_medium=rss&utm_campaign=ios-28-macos-28-multitasking-changes-rumor",
+      "pubDate": "2026-12-14 05:01:19",
+      "description": "對 iOS 功能要求甚高的進階用家，未來有望獲得更多多工處理選項。Apple 正開發 iOS 28 及其他新版 […]",
       "source": "unwire.hk"
     },
     {
-      "title": "日本航空元旦收緊流動電源限制 每個上限降至 100 Wh",
-      "link": "https://unwire.hk/2026/12/13/japan-airlines-power-bank-limit-2027/life-tech/travel/?utm_source=rss&utm_medium=rss&utm_campaign=japan-airlines-power-bank-limit-2027",
-      "pubDate": "2026-12-12 16:49:39",
-      "description": "日本航空（JAL）宣布，2027 年元旦起，流動電源的登機容量上限由每個 160 Wh 降至 100 Wh。年 […]",
+      "title": "META 死機 Facebook、Instagram、Threads 及 WhatsApp 全異常",
+      "link": "https://unwire.hk/2026/12/14/unwire-threads-facebook-buffer-publishing-errors/life-tech/social-network/?utm_source=rss&utm_medium=rss&utm_campaign=unwire-threads-facebook-buffer-publishing-errors",
+      "pubDate": "2026-12-14 04:48:59",
+      "description": "香港時間 12 月 14 日中午，X 陸續有帖文指 Meta 旗下 Threads 及 WhatsApp 有部 […]",
       "source": "unwire.hk"
     },
     {
-      "title": "Netflix 據報奪兩屆男子世界盃美國串流權 涵蓋英語及西班牙語",
-      "link": "https://unwire.hk/2026/12/12/netflix-us-mens-world-cup-streaming-rights/movie-2/?utm_source=rss&utm_medium=rss&utm_campaign=netflix-us-mens-world-cup-streaming-rights",
-      "pubDate": "2026-12-12 14:35:00",
-      "description": "Netflix 據報投得 2030 及 2034 年男子世界盃的美國串流轉播權，涵蓋英語及西班牙語。過去 3  […]",
+      "title": "據報喬布斯親筆編號 Apple-1 將拍賣 估價或達百萬美元",
+      "link": "https://unwire.hk/2026/12/14/apple-1-auction/wireless-home/desktop-pc/?utm_source=rss&utm_medium=rss&utm_campaign=apple-1-auction",
+      "pubDate": "2026-12-14 04:01:59",
+      "description": "據報，一台主板上有 Apple 聯合創辦人喬布斯（Steve Jobs）親筆編號「50」的 Apple-1 將 […]",
       "source": "unwire.hk"
     },
     {
-      "title": "實惠第三方平台疑遭入侵 私隱署指近 134 萬會員資料或受影響",
-      "link": "https://unwire.hk/2026/12/12/pricerite-two-data-breach-reports-member-details/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=pricerite-two-data-breach-reports-member-details",
-      "pubDate": "2026-12-12 14:20:00",
-      "description": "實惠集團有限公司的第三方供應商平台疑遭黑客入侵，會員帳戶資料遭未經授權更改。私隱專員公署接獲兩宗相關資料外洩事 […]",
+      "title": "Google Gemini 智能眼鏡外媒實測 不用拿手機但 AI 有時插嘴",
+      "link": "https://unwire.hk/2026/12/14/google-gemini-intelligent-eyewear-hands-free-review/ai/?utm_source=rss&utm_medium=rss&utm_campaign=google-gemini-intelligent-eyewear-hands-free-review",
+      "pubDate": "2026-12-14 02:46:12",
+      "description": "Google Gemini 智能眼鏡 Intelligent Eyewear 已開售，外媒實測發現，不用拿出手 […]",
       "source": "unwire.hk"
     }
   ],
   "scam": [
+    {
+      "title": "Meta旗下多個平台疑故障　WhatsApp等無法傳送媒體檔",
+      "link": "https://news.rthk.hk/rthk/ch/component/k2/1881450-20261214.htm",
+      "pubDate": "2026-12-14 05:30:16",
+      "description": "Meta旗下多個平台包括WhatsApp、Instagram、Threads、Facebook 懷疑出現故障。\r\n\r\n多名用戶表示，在WhatsApp無法上載及傳送相片、錄音等媒體檔案，但仍能傳送文字；Instagram 無法更新限時動態；Threads無法上載相片或不停重複同一內容等。\r\n\r\n香港資訊科技商會榮譽會長方保僑表示，初步相信屬於平台系統層面故障，並非個別用戶帳戶出現問題。他說，大型科技平台旗下多個服務共用同一套底層架構，包括登入驗證、伺服器及網絡系統，一旦其中一個環節出現問題，便容易令多個平台同時受影響。市民如遇到相關情況，無須急於多次更改密碼或刪除應用程式，可先耐心等候平台修復",
+      "source": "RTHK本地"
+    },
     {
       "title": "東涌西站石屎未灌到頂 發泡膠填罅 涉造假瞞短柱 拘14人半數監督",
       "link": "https://news.mingpao.com/pns/%E8%A6%81%E8%81%9E/article/20261212/s00001/1797011752453/%E6%9D%B1%E6%B6%8C%E8%A5%BF%E7%AB%99%E7%9F%B3%E5%B1%8E%E6%9C%AA%E7%81%8C%E5%88%B0%E9%A0%82-%E7%99%BC%E6%B3%A1%E8%86%A0%E5%A1%AB%E7%BD%85-%E6%B6%89%E9%80%A0%E5%81%87%E7%9E%9E%E7%9F%AD%E6%9F%B1-%E6%8B%9814%E4%BA%BA%E5%8D%8A%E6%95%B8%E7%9B%A3%E7%9D%A3",
@@ -64,13 +71,6 @@
       "link": "https://www.news.gov.hk/chi/2026/12/20261209/20261209_150245_412.html",
       "pubDate": "2026-12-08 16:00:00",
       "description": "律政司司長林定國明日啟程前往歐洲，到訪意大利羅馬、西班牙馬德里和奧地利維也納，出席多個國際法律組織的會議和活動，並到訪當地的法律和爭議解決服務機構，以及與法律界和商界代表會面，推廣香港法律及爭議解決服務的優勢，探討進一步加強國際能力建設的協作。 他在訪問羅馬期間，將出席國際統一私法協會理事會與大會聯席會議，以及私法協會的百年慶典活動。在馬德里將出席由律政司在當地舉辦的交流活動，向當地法律界和商界介紹香港的法律和爭議解決服務。到訪維也納期間，則會出席聯合國國際貿易法委員會成立60周年誌慶壓軸活動，並在專題討論環節發表演說。 林定國12月19日返抵香港。他離港期間，副司長張國鈞將署任司長。",
-      "source": "政府新聞網-治安"
-    },
-    {
-      "title": "香港簽署國際體育仲裁合作備忘錄",
-      "link": "https://www.news.gov.hk/chi/2026/12/20261208/20261208_205020_190.html",
-      "pubDate": "2026-12-07 16:00:00",
-      "description": "律政司代表特區政府簽署國際體育仲裁合作備忘錄，落實有關亞洲體育律師協會在港設立總部和秘書處的合作框架，推動香港成為國際體育爭議解決中心，深化香港作為國際法律及爭議解決服務中心的地位。 在行政長官李家超；深圳國際仲裁院理事會副理事長、華南（香港）國際仲裁院董事局主席、亞洲國際體育仲裁中心名譽主席梁定邦；以及深圳國際仲裁院院長、華南（香港）國際仲裁院執行主席、亞洲國際體育仲裁中心國際理事會成員劉曉春見證下，律政司副司長張國鈞、港協暨奧委會副會長霍啟剛、亞奧理事會總幹事Husain Al-Musallam、亞洲體育律師協會主席Abdullah Al-Hayyan和亞洲國際體育仲裁中心聯席主席李寧簽署",
       "source": "政府新聞網-治安"
     }
   ],
