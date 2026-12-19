@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-18 09:16:33",
+  "updated_at": "2026-12-19 09:03:04",
   "unwire": [
     {
-      "title": "藍十字保險遭網絡攻擊 電子平台及 App 全停",
-      "link": "https://unwire.hk/2026/12/17/blue-cross-insurance-cyberattack-online-services-suspended/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=blue-cross-insurance-cyberattack-online-services-suspended",
-      "pubDate": "2026-12-17 14:57:34",
-      "description": "友邦保險旗下藍十字（亞太）保險有限公司公布，電腦系統遭受網絡攻擊，所有電子平台及應用程式已暫停服務。公司稱暫未 […]",
+      "title": "第一上海及鴻昇證券接連公布保安事故 鴻昇暫只可電話落單",
+      "link": "https://unwire.hk/2026/12/18/first-shanghai-hong-shing-securities-cyber-incidents/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=first-shanghai-hong-shing-securities-cyber-incidents",
+      "pubDate": "2026-12-18 14:40:00",
+      "description": "第一上海證券及鴻昇證券接連公布交易系統保安事故。第一上海指客戶帳戶可能遭未經授權存取；鴻昇確認交易系統遭入侵， […]",
       "source": "unwire.hk"
     },
     {
-      "title": "銀行公會倡「AI 對抗 AI」 籲市民開交易提示及核對月結單",
-      "link": "https://unwire.hk/2026/12/17/hong-kong-banks-ai-security-transaction-alerts/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hong-kong-banks-ai-security-transaction-alerts",
-      "pubDate": "2026-12-17 14:36:09",
-      "description": "香港銀行公會署理主席陳文談及渣打一度暫停網上及流動理財服務時，未有評論個別事件。他表示，銀行業會以「AI 對抗 […]",
+      "title": "醫衞局研究基金系統遭入侵 被查紀錄約千項含銀行帳戶號碼",
+      "link": "https://unwire.hk/2026/12/18/hong-kong-health-research-fund-data-breach/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hong-kong-health-research-fund-data-breach",
+      "pubDate": "2026-12-18 14:24:09",
+      "description": "醫務衞生局公布，轄下研究基金秘書處的研究項目管理系統遭未經授權取用，約 5,000 個帳戶的個人資料受影響，不 […]",
       "source": "unwire.hk"
     },
     {
-      "title": "據報意大利禁 13 歲以下開社交媒體帳戶 平台須核實年齡",
-      "link": "https://unwire.hk/2026/12/17/italy-social-media-child-age-verification/life-tech/social-network/?utm_source=rss&utm_medium=rss&utm_campaign=italy-social-media-child-age-verification",
-      "pubDate": "2026-12-17 11:44:25",
-      "description": "意大利據報立法禁止 13 歲以下兒童擁有社交媒體帳戶，背景是外界愈來愈擔心社交媒體影響兒童心理健康。13 及  […]",
+      "title": "人中之龍描繪男性人生 橫山稱不會迎合女性 外媒卻指不顧女性市場",
+      "link": "https://unwire.hk/2026/12/18/like-a-dragon-yokoyama-female-fans/game-channel/?utm_source=rss&utm_medium=rss&utm_campaign=like-a-dragon-yokoyama-female-fans",
+      "pubDate": "2026-12-18 12:10:43",
+      "description": "《人中之龍》系列一開始只以男性為對象，一直描寫極道男性的人生；堅持這個決定，最終反而得到女性玩家青睞，並因此取 […]",
       "source": "unwire.hk"
     },
     {
-      "title": "海關籲停用 3 款無線流動電源 測試鋁片最高達 202.1°C",
-      "link": "https://unwire.hk/2026/12/17/hong-kong-customs-wireless-power-bank-warning/mobile-phone/phone-parts/?utm_source=rss&utm_medium=rss&utm_campaign=hong-kong-customs-wireless-power-bank-warning",
-      "pubDate": "2026-12-17 11:08:51",
-      "description": "香港海關呼籲市民停用 3 款具備無線充電功能的流動電源，指產品有過熱及引致燒傷的風險。海關試購 20 款流動電 […]",
+      "title": "2027 年 DSE 禁戴智能眼鏡 關機仍違規取消全部成績",
+      "link": "https://unwire.hk/2026/12/18/hong-kong-dse-2027-smart-glasses-ban/learning/?utm_source=rss&utm_medium=rss&utm_campaign=hong-kong-dse-2027-smart-glasses-ban",
+      "pubDate": "2026-12-18 10:17:46",
+      "description": "考評局公布 2027 年香港中學文憑試（DSE）防作弊新規，考生不得在試場範圍內佩戴或放置智能眼鏡及其他智能穿 […]",
       "source": "unwire.hk"
     },
     {
-      "title": "港珠澳大橋私家車刷臉過關 入境處推智通行免出示證件",
-      "link": "https://unwire.hk/2026/12/17/hong-kong-zhuhai-macao-bridge-autos-clearance/life-tech/smartcity/?utm_source=rss&utm_medium=rss&utm_campaign=hong-kong-zhuhai-macao-bridge-autos-clearance",
-      "pubDate": "2026-12-17 10:28:28",
-      "description": "港珠澳大橋香港口岸即將推出「智通行」（AUTOS）先導計劃，跨境私家車旅客日後有望安坐車內，毋須出示證件便可完 […]",
+      "title": "校長稱姓名成績對黑客不值錢 陳沛然斥無知卻不自知",
+      "link": "https://unwire.hk/2026/12/18/eclass-data-breach-student-records-school-impersonation/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=eclass-data-breach-student-records-school-impersonation",
+      "pubDate": "2026-12-18 09:58:50",
+      "description": "校園綜合平台 eClass 早前遭惡意攻擊，約 50 間學校資料被未經授權存取。英華小學校長陳美娟日前表示，平 […]",
       "source": "unwire.hk"
     }
   ],
   "scam": [
+    {
+      "title": "兩名19歲內地男涉為詐騙集團收款被捕　警方正追查至少4名潛在受害人下落",
+      "link": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261218/s00001/1797600406322/%E5%85%A9%E5%90%8D19%E6%AD%B2%E5%85%A7%E5%9C%B0%E7%94%B7%E6%B6%89%E7%82%BA%E8%A9%90%E9%A8%99%E9%9B%86%E5%9C%98%E6%94%B6%E6%AC%BE%E8%A2%AB%E6%8D%95-%E8%AD%A6%E6%96%B9%E6%AD%A3%E8%BF%BD%E6%9F%A5%E8%87%B3%E5%B0%914%E5%90%8D%E6%BD%9B%E5%9C%A8%E5%8F%97%E5%AE%B3%E4%BA%BA%E4%B8%8B%E8%90%BD",
+      "pubDate": "2026-12-18 13:22:21",
+      "description": "警方12月16日接獲兩名75及81歲男子報案，指接獲來電聲稱其女兒急需用錢，報案人同日分別在葵涌兩個公園把合共16.7萬元現金交予騙徒，其後懷疑自己受騙。葵青警區刑事調查隊第四隊人員調查後，昨日（17日）在油麻地拘捕兩名均為19歲的內地男子，涉嫌「以欺騙手段取得財產」。兩名被捕人現正被扣留調查。",
+      "source": "明報即時港聞"
+    },
+    {
+      "title": "13名食環小販管理主任「蛇王」　署方就其中11人開展紀律處分程序",
+      "link": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261218/s00001/1797588236209/13%E5%90%8D%E9%A3%9F%E7%92%B0%E5%B0%8F%E8%B2%A9%E7%AE%A1%E7%90%86%E4%B8%BB%E4%BB%BB%E3%80%8C%E8%9B%87%E7%8E%8B%E3%80%8D-%E7%BD%B2%E6%96%B9%E5%B0%B1%E5%85%B6%E4%B8%AD11%E4%BA%BA%E9%96%8B%E5%B1%95%E7%B4%80%E5%BE%8B%E8%99%95%E5%88%86%E7%A8%8B%E5%BA%8F",
+      "pubDate": "2026-12-18 10:13:30",
+      "description": "13名小販管理主任職系人員涉嫌以參與工會事務為由騙取部門批准及擅離職守，食環署今（18日）經審視相關證據及人員的申述後，根據《公務人員（管理）命令》第10條，下令就其中11名人員開展紀律處分程序；餘下兩名人員的個案仍在跟進，署方會因應調查結果決定適當行動。",
+      "source": "明報即時港聞"
+    },
+    {
+      "title": "食環署對11人展開紀律處分程序",
+      "link": "https://www.news.gov.hk/chi/2026/12/20261218/20261218_180359_489.html",
+      "pubDate": "2026-12-17 16:00:00",
+      "description": "就早前13名小販管理主任職系人員涉嫌以參與工會事務為由騙取部門批准和擅離職守事件，食物環境衞生署審視相關證據和人員的申述後，今日根據《公務人員（管理）命令》第十條，下令對其中11人展開紀律處分程序。 該條款適用於嚴重不當行為的個案，若指控確立，最嚴重可導致革職的處分。署方仍在跟進餘下兩名人員的個案，會因應調查結果決定適當行動。 政府非常重視公務員的品行和操守，絕不姑息涉嫌違法違紀的人員。",
+      "source": "政府新聞網-主要"
+    },
+    {
+      "title": "香港哈薩克斯坦免簽逗留期限延長",
+      "link": "https://www.news.gov.hk/chi/2026/12/20261217/20261217_184128_493.html",
+      "pubDate": "2026-12-16 16:00:00",
+      "description": "保安局局長鄧炳強與哈薩克斯坦共和國駐華大使沙赫拉特‧努雷舍夫今日分別代表香港特區和哈薩克斯坦，簽署關於互免簽證協定的修訂議定書，進一步延長雙方互免簽證逗留期限至最長30日。　　   香港與哈薩克斯坦於2012年簽署互免簽證協定，讓香港特區護照持有人免簽證前往哈薩克斯坦旅遊，最長可逗留14日。同時，哈薩克斯坦國民也可免簽證前往香港旅遊，最長可逗留14日。 今日簽署的修訂議定書有助加強雙方在旅遊、文化和經濟方面的聯繫。 待哈薩克斯坦完成所需內部程序後，延長互免簽證逗留期限便會生效，具體日期另行公告。 目前共有178個國家及地區給予特區護照持有人免簽證或落地簽證待遇。",
+      "source": "政府新聞網-治安"
+    },
     {
       "title": "優化香港居民使用e-道服務",
       "link": "https://www.news.gov.hk/chi/2026/12/20261216/20261216_181623_198.html",
       "pubDate": "2026-12-15 16:00:00",
       "description": "入境事務處明日起擴展e-道服務至合資格的特區簽證身份書持有人，並調整香港居民使用「登機易e-道」和「容易飛e-道」服務的適用年齡至七歲或以上。 現時，年滿七歲的合資格香港永久性居民，以及年滿11歲的合資格香港居民，只要持有智能身份證，均可使用e-道服務。此外，年滿11歲的合資格香港居民可於香港國際機場使用「登機易e-道」和「容易飛e-道」服務。 明日起，e-道服務範圍擴展至七歲至十歲、身高達1.1米並持有效簽證身份書的香港居民。合資格的香港居民無須預先登記，即可於各管制站以簽證身份書使用e-道服務，透過容貌識別技術自助辦理出入境檢查手續。這次服務擴展暫不適用於皇崗口岸的「合作查驗」自助通道。 ",
       "source": "政府新聞網-治安"
-    },
-    {
-      "title": "緊急警示系統下月6日舉行測試",
-      "link": "https://www.news.gov.hk/chi/2026/12/20261216/20261216_114829_675.html",
-      "pubDate": "2026-12-15 16:00:00",
-      "description": "為呼應香港特區第一個五規劃和施政報告提出要強化防災、減災、救災能力，保安局連同通訊事務管理局辦公室、民政事務總署、警務處和民眾安全服務隊，將於下月6日在西貢荔枝莊舉辦緊急警示系統測試，提升市民避險意識，並深化公眾對緊急警示系統的認知。 設立緊急警示系統的目的，是讓各政策局及部門在發生嚴重緊急情況下，透過流動網絡向本港流動服務用戶發送緊急警報。系統於今年2月升級，除可發出全港警示，也可在全港18區的其中一區或聯區發出警示；處理發放警示所需的時間，也由以往約一小時大幅縮短至約15分鐘。 這次系統測試將於下月6日下午1時在西貢荔枝莊進行。受限於流動網絡信號的傳播特性，除西貢荔枝莊一帶居民，屆時身處鄰",
-      "source": "政府新聞網-治安"
-    },
-    {
-      "title": "eClass可望周五恢復服務",
-      "link": "https://www.news.gov.hk/chi/2026/12/20261216/20261216_111325_199.html",
-      "pubDate": "2026-12-15 16:00:00",
-      "description": "教育局局長蔡若蓮表示，局方非常關注校園綜合平台eClass事件；供應商正努力修補和進行風險評估，eClass可望在本周五恢復服務。 蔡若蓮今日在延安會見傳媒時說，局方得悉事件後，已即時責成相關供應商確保學校系統運作安全，並做好風險評估。如果沒有其他問題，eClass應可在本周五恢復服務。目前，教育局正運用雲端校管系統支援學校處理校務。 她又指，明白到現時推進數字教育轉型、人工智能高速發展的年代，學校運用人工智能或數字系統也會面對一定風險，在這次處理eClass事件或未來構建數字管理系統時，都會加強協助學校。",
-      "source": "政府新聞網-治安"
-    },
-    {
-      "title": "林定國馬德里推廣香港法律服務",
-      "link": "https://www.news.gov.hk/chi/2026/12/20261215/20261215_124322_062.html",
-      "pubDate": "2026-12-14 16:00:00",
-      "description": "律政司司長林定國上周六至昨日在西班牙馬德里繼續歐洲訪問行程，出席律政司舉辦的香港法律及爭議解決服務交流午宴，並與當地仲裁機構和法律專業團體代表會面，今日轉往奧地利維也納繼續行程。 林定國在馬德里期間，與中華人民共和國駐西班牙王國兼駐安道爾公國特命全權大使姚敬會面，介紹律政司在深化香港國際法律及解決爭議服務中心地位的工作進展，並感謝大使館為律政司在馬德里舉行的交流活動提供鼎力協助。 他昨日也到訪西班牙及伊比利亞美洲仲裁俱樂部，與俱樂部主席María José Menéndez和副主席Álvaro López de Argumedo等代表會面，討論加強香港與歐洲爭議解決服務界的聯繫和合作。 林定國",
-      "source": "政府新聞網-治安"
-    },
-    {
-      "title": "堅決反對美方所謂報告抹黑香港",
-      "link": "https://www.news.gov.hk/chi/2026/12/20261212/20261212_102524_052.html",
-      "pubDate": "2026-12-10 16:00:00",
-      "description": "美國國會及行政當局中國委員會發表的所謂報告，針對香港特區在維護國家安全方面的情況作出不實言論和惡意污衊抹黑，特區政府表示強烈不滿和堅決反對。 特區政府堅決維護國家主權、安全和發展利益，全面準確貫徹「一國兩制」方針的最高原則。香港是法治社會，特區政府一直依法履行維護國家安全的憲制責任，堅持有法必依、執法必嚴、違法必究。特區政府強烈敦促美方立即停止干涉純屬中國內政的香港事務。 特區政府堅定維護香港市民受到法律保障的權利和自由。自香港回歸祖國以來，人權一直受到《憲法》和《基本法》的堅實憲制保障。《香港國安法》和《維護國家安全條例》訂明的罪行精準針對危害國家安全的行為，清楚訂明構成有關罪行的元素和刑罰",
-      "source": "政府新聞網-治安"
     }
   ],
-  "scam_is_fallback": true,
+  "scam_is_fallback": false,
   "unwire_count": 5,
   "scam_count": 5
 }
