@@ -1,76 +1,76 @@
 {
-  "updated_at": "2026-12-19 09:03:04",
+  "updated_at": "2026-12-20 08:32:51",
   "unwire": [
     {
-      "title": "第一上海及鴻昇證券接連公布保安事故 鴻昇暫只可電話落單",
-      "link": "https://unwire.hk/2026/12/18/first-shanghai-hong-shing-securities-cyber-incidents/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=first-shanghai-hong-shing-securities-cyber-incidents",
-      "pubDate": "2026-12-18 14:40:00",
-      "description": "第一上海證券及鴻昇證券接連公布交易系統保安事故。第一上海指客戶帳戶可能遭未經授權存取；鴻昇確認交易系統遭入侵， […]",
+      "title": "Claude 提出數萬個生物學猜想　Anthropic 擬撥最多 1 億美元驗證",
+      "link": "https://unwire.hk/2026/12/19/anthropic-claude-conjectures-biology-research-grants/ai/?utm_source=rss&utm_medium=rss&utm_campaign=anthropic-claude-conjectures-biology-research-grants",
+      "pubDate": "2026-12-19 14:00:40",
+      "description": "Anthropic 於 12 月 17 日公布，旗下 AI 助手 Claude 分析公開科研數據後，提出數萬個生物學猜想。公司從中挑選數百項放上 Claude Conjectures 網站，並計劃提供最多 1 億美元（約港幣 7.8 億元），資助科學家以實驗驗證。",
       "source": "unwire.hk"
     },
     {
-      "title": "醫衞局研究基金系統遭入侵 被查紀錄約千項含銀行帳戶號碼",
-      "link": "https://unwire.hk/2026/12/18/hong-kong-health-research-fund-data-breach/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hong-kong-health-research-fund-data-breach",
-      "pubDate": "2026-12-18 14:24:09",
-      "description": "醫務衞生局公布，轄下研究基金秘書處的研究項目管理系統遭未經授權取用，約 5,000 個帳戶的個人資料受影響，不 […]",
+      "title": "《薩爾達傳說》真人電影首公開片段　香港時間 12 月 22 日晚 10 時播出",
+      "link": "https://unwire.hk/2026/12/19/zelda-live-action-movie-nintendo-direct-hong-kong/movie-2/?utm_source=rss&utm_medium=rss&utm_campaign=zelda-live-action-movie-nintendo-direct-hong-kong",
+      "pubDate": "2026-12-19 13:00:49",
+      "description": "任天堂宣布，香港時間 12 月 22 日（星期二）晚上 10 時將舉行《薩爾達傳說》真人電影網上直面會，首次公開電影片段。任天堂在節目專頁列明，今次節目已預先錄影，全程只介紹電影，不會公布遊戲新消息。",
       "source": "unwire.hk"
     },
     {
-      "title": "人中之龍描繪男性人生 橫山稱不會迎合女性 外媒卻指不顧女性市場",
-      "link": "https://unwire.hk/2026/12/18/like-a-dragon-yokoyama-female-fans/game-channel/?utm_source=rss&utm_medium=rss&utm_campaign=like-a-dragon-yokoyama-female-fans",
-      "pubDate": "2026-12-18 12:10:43",
-      "description": "《人中之龍》系列一開始只以男性為對象，一直描寫極道男性的人生；堅持這個決定，最終反而得到女性玩家青睞，並因此取 […]",
+      "title": "Sony 行政總裁稱不急推 PS6 指 PS5 加價後銷量破億",
+      "link": "https://unwire.hk/2026/12/19/sony-ps5-sales-ps6-launch-timing/game-channel/?utm_source=rss&utm_medium=rss&utm_campaign=sony-ps5-sales-ps6-launch-timing",
+      "pubDate": "2026-12-19 12:12:50",
+      "description": "Sony 集團行政總裁十時裕樹（Hiroki Totoki）據報在投資者關係訪談中表示，PS5 多次加價後銷情 […]",
       "source": "unwire.hk"
     },
     {
-      "title": "2027 年 DSE 禁戴智能眼鏡 關機仍違規取消全部成績",
-      "link": "https://unwire.hk/2026/12/18/hong-kong-dse-2027-smart-glasses-ban/learning/?utm_source=rss&utm_medium=rss&utm_campaign=hong-kong-dse-2027-smart-glasses-ban",
-      "pubDate": "2026-12-18 10:17:46",
-      "description": "考評局公布 2027 年香港中學文憑試（DSE）防作弊新規，考生不得在試場範圍內佩戴或放置智能眼鏡及其他智能穿 […]",
+      "title": "Google 預設開放 Gemini 惹爭議　僅約 27% 學校管理員曾打開通知電郵",
+      "link": "https://unwire.hk/2026/12/19/google-gemini-schools-parents-ftc-email-notice/life-tech/school/?utm_source=rss&utm_medium=rss&utm_campaign=google-gemini-schools-parents-ftc-email-notice",
+      "pubDate": "2026-12-19 12:00:28",
+      "description": "Google 於 2025 年向中小學生預設開放 Gemini 前，已收到家長對 AI 影響子女獨立思考的意見。美國聯邦貿易委員會（FTC）在訴狀引述 Google 內部紀錄，指約 100 萬名收到通知電郵的教育版帳戶管理員中，只有約 27% 打開首封電郵。",
       "source": "unwire.hk"
     },
     {
-      "title": "校長稱姓名成績對黑客不值錢 陳沛然斥無知卻不自知",
-      "link": "https://unwire.hk/2026/12/18/eclass-data-breach-student-records-school-impersonation/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=eclass-data-breach-student-records-school-impersonation",
-      "pubDate": "2026-12-18 09:58:50",
-      "description": "校園綜合平台 eClass 早前遭惡意攻擊，約 50 間學校資料被未經授權存取。英華小學校長陳美娟日前表示，平 […]",
+      "title": "英國太空線蟲返回地球　迷你實驗室在太空站外遙控拍攝",
+      "link": "https://unwire.hk/2026/12/19/uk-space-worms-iss-miniature-lab-return/fun-tech/?utm_source=rss&utm_medium=rss&utm_campaign=uk-space-worms-iss-miniature-lab-return",
+      "pubDate": "2026-12-19 11:00:16",
+      "description": "英國研究團隊送上國際太空站的線蟲樣本完成約 7 個月太空任務，隨迷你實驗室返回地球，在太平洋濺落。據英國李斯特大學及埃克塞特大學公布，研究人員在地面已可遙控太空站外的儀器，觀察只有約 1 毫米長的秀麗隱桿線蟲。",
       "source": "unwire.hk"
     }
   ],
   "scam": [
     {
-      "title": "兩名19歲內地男涉為詐騙集團收款被捕　警方正追查至少4名潛在受害人下落",
-      "link": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261218/s00001/1797600406322/%E5%85%A9%E5%90%8D19%E6%AD%B2%E5%85%A7%E5%9C%B0%E7%94%B7%E6%B6%89%E7%82%BA%E8%A9%90%E9%A8%99%E9%9B%86%E5%9C%98%E6%94%B6%E6%AC%BE%E8%A2%AB%E6%8D%95-%E8%AD%A6%E6%96%B9%E6%AD%A3%E8%BF%BD%E6%9F%A5%E8%87%B3%E5%B0%914%E5%90%8D%E6%BD%9B%E5%9C%A8%E5%8F%97%E5%AE%B3%E4%BA%BA%E4%B8%8B%E8%90%BD",
-      "pubDate": "2026-12-18 13:22:21",
-      "description": "警方12月16日接獲兩名75及81歲男子報案，指接獲來電聲稱其女兒急需用錢，報案人同日分別在葵涌兩個公園把合共16.7萬元現金交予騙徒，其後懷疑自己受騙。葵青警區刑事調查隊第四隊人員調查後，昨日（17日）在油麻地拘捕兩名均為19歲的內地男子，涉嫌「以欺騙手段取得財產」。兩名被捕人現正被扣留調查。",
+      "title": "55歲男墮刷單網騙失250萬　警一周內接報30宗求職騙案",
+      "link": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261219/s00001/1797656083719/55%E6%AD%B2%E7%94%B7%E5%A2%AE%E5%88%B7%E5%96%AE%E7%B6%B2%E9%A8%99%E5%A4%B1250%E8%90%AC-%E8%AD%A6%E4%B8%80%E5%91%A8%E5%85%A7%E6%8E%A5%E5%A0%B130%E5%AE%97%E6%B1%82%E8%81%B7%E9%A8%99%E6%A1%88",
+      "pubDate": "2026-12-19 06:25:57",
+      "description": "警方Facebook專頁「守網者」發出貼文，指過去一周共接獲近30宗網上求職騙案，總損失逾840萬。其中一宗個案事主被誘參與聲稱預訂酒店房「刷單」以賺取佣金，結果被騙近250萬元。",
       "source": "明報即時港聞"
     },
     {
-      "title": "13名食環小販管理主任「蛇王」　署方就其中11人開展紀律處分程序",
-      "link": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261218/s00001/1797588236209/13%E5%90%8D%E9%A3%9F%E7%92%B0%E5%B0%8F%E8%B2%A9%E7%AE%A1%E7%90%86%E4%B8%BB%E4%BB%BB%E3%80%8C%E8%9B%87%E7%8E%8B%E3%80%8D-%E7%BD%B2%E6%96%B9%E5%B0%B1%E5%85%B6%E4%B8%AD11%E4%BA%BA%E9%96%8B%E5%B1%95%E7%B4%80%E5%BE%8B%E8%99%95%E5%88%86%E7%A8%8B%E5%BA%8F",
-      "pubDate": "2026-12-18 10:13:30",
-      "description": "13名小販管理主任職系人員涉嫌以參與工會事務為由騙取部門批准及擅離職守，食環署今（18日）經審視相關證據及人員的申述後，根據《公務人員（管理）命令》第10條，下令就其中11名人員開展紀律處分程序；餘下兩名人員的個案仍在跟進，署方會因應調查結果決定適當行動。",
-      "source": "明報即時港聞"
+      "title": "【聖誕送禮指南】暖心實用兼備！ 精選 10 款生活好物，增添節日儀式感！",
+      "link": "https://hk.news.yahoo.com/%E3%80%90%E8%81%96%E8%AA%95%E9%80%81%E7%A6%AE%E6%8C%87%E5%8D%97%E3%80%91%E6%9A%96%E5%BF%83%E5%AF%A6%E7%94%A8%E5%85%BC%E5%82%99%EF%BC%81-%E7%B2%BE%E9%81%B8-10-%E6%AC%BE%E7%94%9F%E6%B4%BB%E5%A5%BD%E7%89%A9%EF%BC%8C%E5%A2%9E%E6%B7%BB%E7%AF%80%E6%97%A5%E5%84%80%E5%BC%8F%E6%84%9F%EF%BC%81-000000097.html",
+      "pubDate": "2026-12-19 00:00:00",
+      "description": "每年聖誕揀禮物最怕「中伏」！買擺設驚被嫌阻地方、買得太「大路」又欠缺驚喜！想喺今個聖誕送一份既體面有質感，又真正融入對方日常生活嘅「零失手」禮物，不妨參考以下精選生活好物清單。由暖心入廚、出國旅行、家居儀式感到辦公室療癒小物一應俱全，無論你嘅預算係百幾蚊定幾千蚊，都保證幫你輕鬆搵到最啱心水嘅聖誕禮物！",
+      "source": "Yahoo香港"
     },
     {
-      "title": "食環署對11人展開紀律處分程序",
-      "link": "https://www.news.gov.hk/chi/2026/12/20261218/20261218_180359_489.html",
+      "title": "12月以來遭網攻或資料外泄公司機構逾20間　詐騙手法層出不窮　專家、私隱署提醒一文看",
+      "link": "https://news.mingpao.com/ins/%E7%86%B1%E9%BB%9E/article/20261218/s00024/1797558539961/12%E6%9C%88%E4%BB%A5%E4%BE%86%E9%81%AD%E7%B6%B2%E6%94%BB%E6%88%96%E8%B3%87%E6%96%99%E5%A4%96%E6%B3%84%E5%85%AC%E5%8F%B8%E6%A9%9F%E6%A7%8B%E9%80%BE20%E9%96%93-%E8%A9%90%E9%A8%99%E6%89%8B%E6%B3%95%E5%B1%A4%E5%87%BA%E4%B8%8D%E7%AA%AE-%E5%B0%88%E5%AE%B6-%E7%A7%81%E9%9A%B1%E7%BD%B2%E6%8F%90%E9%86%92%E4%B8%80%E6%96%87%E7%9C%8B",
+      "pubDate": "2026-12-18 04:22:34",
+      "description": "最近有沒有收過可疑來電？對方對你瞭如指掌，甚至說得出你的個人資料，小心可能是詐騙電話。最近遊戲直播主陳兩儀及商台DJ阮子健都分別接到一間自稱家俬店電話，兩人都有在該家俬店訂購物品，對方清楚知道訂單，更聲稱要退款欲套取銀行資料。最後陳兩儀在社交平台稱受騙，損失了150萬元積蓄，阮子健就直接去門市查問，沒有被騙。不過相關家俬店並未有公布有資料曾外泄。",
+      "source": "明報即時"
+    },
+    {
+      "title": "醫衞局研究基金秘書處系統被入侵",
+      "link": "https://www.news.gov.hk/chi/2026/12/20261218/20261218_215102_774.html",
       "pubDate": "2026-12-17 16:00:00",
-      "description": "就早前13名小販管理主任職系人員涉嫌以參與工會事務為由騙取部門批准和擅離職守事件，食物環境衞生署審視相關證據和人員的申述後，今日根據《公務人員（管理）命令》第十條，下令對其中11人展開紀律處分程序。 該條款適用於嚴重不當行為的個案，若指控確立，最嚴重可導致革職的處分。署方仍在跟進餘下兩名人員的個案，會因應調查結果決定適當行動。 政府非常重視公務員的品行和操守，絕不姑息涉嫌違法違紀的人員。",
-      "source": "政府新聞網-主要"
-    },
-    {
-      "title": "香港哈薩克斯坦免簽逗留期限延長",
-      "link": "https://www.news.gov.hk/chi/2026/12/20261217/20261217_184128_493.html",
-      "pubDate": "2026-12-16 16:00:00",
-      "description": "保安局局長鄧炳強與哈薩克斯坦共和國駐華大使沙赫拉特‧努雷舍夫今日分別代表香港特區和哈薩克斯坦，簽署關於互免簽證協定的修訂議定書，進一步延長雙方互免簽證逗留期限至最長30日。　　   香港與哈薩克斯坦於2012年簽署互免簽證協定，讓香港特區護照持有人免簽證前往哈薩克斯坦旅遊，最長可逗留14日。同時，哈薩克斯坦國民也可免簽證前往香港旅遊，最長可逗留14日。 今日簽署的修訂議定書有助加強雙方在旅遊、文化和經濟方面的聯繫。 待哈薩克斯坦完成所需內部程序後，延長互免簽證逗留期限便會生效，具體日期另行公告。 目前共有178個國家及地區給予特區護照持有人免簽證或落地簽證待遇。",
+      "description": "醫務衞生局今日公布，該局轄下研究基金秘書處的研究項目管理電腦系統早前發生系統保安事件，涉及約5,000個系統帳戶的個人資料和約2,600名非本地評審員的收款資料遭未經授權查閱。 該局已即時採取應對措施，包括聘用外部獨立事件應變顧問為系統進行全面掃描、修復及驗證，並在把安全威脅解除後於本月14日恢復系統對外服務，其後未有再錄得系統保安事件。 涉事系統用以處理醫療衞生研究基金資助項目的文書往來，包括撥款申請、評審和報告提交事宜，並由外判承辦商負責維護。系統用戶主要為基金申請人和評審人員，大多為大學的研究人員。 外部顧問昨日向醫衞局提交報告，確定受影響帳戶約5,000個，涉及儲存於系統內的個人資料主",
       "source": "政府新聞網-治安"
     },
     {
-      "title": "優化香港居民使用e-道服務",
-      "link": "https://www.news.gov.hk/chi/2026/12/20261216/20261216_181623_198.html",
-      "pubDate": "2026-12-15 16:00:00",
-      "description": "入境事務處明日起擴展e-道服務至合資格的特區簽證身份書持有人，並調整香港居民使用「登機易e-道」和「容易飛e-道」服務的適用年齡至七歲或以上。 現時，年滿七歲的合資格香港永久性居民，以及年滿11歲的合資格香港居民，只要持有智能身份證，均可使用e-道服務。此外，年滿11歲的合資格香港居民可於香港國際機場使用「登機易e-道」和「容易飛e-道」服務。 明日起，e-道服務範圍擴展至七歲至十歲、身高達1.1米並持有效簽證身份書的香港居民。合資格的香港居民無須預先登記，即可於各管制站以簽證身份書使用e-道服務，透過容貌識別技術自助辦理出入境檢查手續。這次服務擴展暫不適用於皇崗口岸的「合作查驗」自助通道。 ",
+      "title": "網絡反恐桌上演練完成",
+      "link": "https://www.news.gov.hk/chi/2026/12/20261218/20261218_191009_172.html",
+      "pubDate": "2026-12-17 16:00:00",
+      "description": "跨部門反恐專責組連同警務處網絡安全及科技罪案調查科今日在警察總部舉辦網絡反恐桌上演練，以提升政府部門及公私營機構應對網絡攻擊的能力。逾100名來自超過30個部門及公私營機構的資訊科技和網絡安全人員參與。 保安局副局長卓孝業在演練上致辭時表示，近月世界各地不同的機構接連遭受網絡攻擊，香港也不能倖免，這次演練正是回應這真實而迫切的威脅。香港作為高度開放城市，容易成為攻擊目標，必須強化防禦能力，持續完善和提升網絡安全能力，群策群力，鞏固香港整體網絡安全。 這次桌上演練是代號為「勇光」的大型跨部門反恐演練的其中一部分，模擬政府部門及公私營機構遭受不同類型的網絡攻擊，除傳統的網絡攻撃，也加入人工智能、屏",
       "source": "政府新聞網-治安"
     }
   ],
