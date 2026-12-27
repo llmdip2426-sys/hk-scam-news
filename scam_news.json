@@ -1,80 +1,8 @@
 {
-  "updated_at": "2026-12-26 10:04:18",
-  "unwire": [
-    {
-      "title": "友邦 300 萬客戶資料傳暗網 800 美元兜售 公司稱未有證據已報警",
-      "link": "https://unwire.hk/2026/12/25/aia-hong-kong-dark-web-data-claims/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=aia-hong-kong-dark-web-data-claims",
-      "pubDate": "2026-12-25 15:54:57",
-      "description": "網上近日流傳截圖，聲稱有人在暗網以 800 美元（約 6,240 港元）兜售友邦香港約 300 萬名港澳客戶資 […]",
-      "source": "unwire.hk"
-    },
-    {
-      "title": "日本 Second Street 遭入侵 5.4 萬信用卡全號碼連安全碼外洩 log 存 6 個月",
-      "link": "https://unwire.hk/2026/12/25/second-street-online-store-card-data-breach/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=second-street-online-store-card-data-breach",
-      "pubDate": "2026-12-25 15:54:44",
-      "description": "日本二手服飾連鎖店 Second Street 的網上商店遭第三方入侵，母公司 Second Retailin […]",
-      "source": "unwire.hk"
-    },
-    {
-      "title": "教宗良十四世聖誕再談 AI 批評把人命置於經濟利益之下",
-      "link": "https://unwire.hk/2026/12/25/pope-leo-ai-christmas/ai/?utm_source=rss&utm_medium=rss&utm_campaign=pope-leo-ai-christmas",
-      "pubDate": "2026-12-25 14:27:51",
-      "description": "教宗良十四世在聖誕日彌撒講道警告，人工智能（AI）帶來的挑戰「日益複雜和迫切」，並批評把人的生命置於經濟利益之 […]",
-      "source": "unwire.hk"
-    },
-    {
-      "title": "德國聖誕市集播 AI 歌 主辦人花約 300 歐元買配樂",
-      "link": "https://unwire.hk/2026/12/25/germany-leverkusen-christmas-market-ai-music-licensing/ai/?utm_source=rss&utm_medium=rss&utm_campaign=germany-leverkusen-christmas-market-ai-music-licensing",
-      "pubDate": "2026-12-25 13:45:12",
-      "description": "德國勒沃庫森（Leverkusen）的 Christkindchenmarkt 聖誕市集今年用 AI 生成的聖 […]",
-      "source": "unwire.hk"
-    },
-    {
-      "title": "遊客誤以為講國語加 2 元 原來外賣盒收費 單上註明國語叫號",
-      "link": "https://unwire.hk/2026/12/25/mandarin-charge-receipt/hottopic/spotlight/?utm_source=rss&utm_medium=rss&utm_campaign=mandarin-charge-receipt",
-      "pubDate": "2026-12-25 09:27:02",
-      "description": "一張香港食肆收據近日在網上流傳，單上「國語」備註與「+$2」收費相鄰排列，令發帖者誤以為在香港吃飯、說普通話要 […]",
-      "source": "unwire.hk"
-    }
-  ],
-  "scam": [
-    {
-      "title": "短片播完可自動再播　WhatsApp 測試加推短片循環播放功能",
-      "link": "https://hk.news.yahoo.com/%E7%9F%AD%E7%89%87%E6%92%AD%E5%AE%8C%E5%8F%AF%E8%87%AA%E5%8B%95%E5%86%8D%E6%92%AD-whatsapp-%E6%B8%AC%E8%A9%A6%E5%8A%A0%E6%8E%A8%E7%9F%AD%E7%89%87%E5%BE%AA%E7%92%B0%E6%92%AD%E6%94%BE%E5%8A%9F%E8%83%BD-000004967.html",
-      "pubDate": "2026-12-25 00:00:04",
-      "description": "有時我們在 WhatsApp，收到親朋好友傳來一段有趣的影片，播放完畢就隨即想再看一次，以目前來說我們要自行再... 這篇文章 短片播完可自動再播 WhatsApp 測試加推短片循環播放功能 最早出現於 PC3 Magazine。",
-      "source": "Yahoo香港"
-    },
-    {
-      "title": "入境處擴自助申請及領取服務範圍",
-      "link": "https://www.news.gov.hk/chi/2026/12/20261223/20261223_201049_250.html",
-      "pubDate": "2026-12-22 16:00:00",
-      "description": "入境事務處宣布，申請個人證件服務站和領取個人證件服務站的服務範圍明日起進一步擴展，讓更多合資格人士可透過服務站自助申請及領取香港身份證和旅行證件。 服務站設於將軍澳入境處總部。明日起，年滿11歲的合資格人士可透過申請服務站，辦理已核實永久性居民身份證資格而需換領永久性居民身份證的申請，以及因遺失身份證而提出的補領申請。 另外，年滿11歲的合資格人士可透過服務站辦理三類特區護照申請，包括首次申請、一般換領，以及因原有特區護照已遺失或損毀的補領申請。 申請服務站也會新增特區簽證身份書換領服務。持有有效簽證身份書的人士，不論年齡，均可透過服務站辦理因簽證身份書即將到期而提交的換領申請，無須預約。 領",
-      "source": "政府新聞網-治安"
-    },
-    {
-      "title": "特別交通安排配合聖誕慶祝活動",
-      "link": "https://www.news.gov.hk/chi/2026/12/20261223/20261223_161615_792.html",
-      "pubDate": "2026-12-22 16:00:00",
-      "description": "為配合聖誕慶祝活動，由明日平安夜開始，警方會分階段在港島和九龍實施特別交通安排，並持續對交通和人流作風險評估，有需要時或會封閉更多路段。警方呼籲市民應及早規劃行程，盡量使用公共交通服務。 警務處西九龍總區交通部執行及管制組總督察鄭俊傑今日在記者會上闡述西九龍區的封路安排。 第一階段封路晚上6時實施，範圍包括尖沙咀市中心、尖東和西九文化區一帶，封閉路段包括廣東道、九龍公園徑南行、彌敦道、漆咸道南、梳士巴利道、紅磡繞道和博物館道一帶。 第二階段封路晚上6時半實施，封閉路段包括九龍公園徑北行和整個天星碼頭巴士總站。 港島方面，警務處港島總區交通部執行及管制組高級督察黃嘉穎表示，明日下午2時至翌日上午",
-      "source": "政府新聞網-治安"
-    },
-    {
-      "title": "跨部門會議推進人工智能治理",
-      "link": "https://www.news.gov.hk/chi/2026/12/20261223/20261223_152655_539.html",
-      "pubDate": "2026-12-22 16:00:00",
-      "description": "律政司司長林定國今日召開AI法律及治理跨部門工作組會議，推進政府在人工智能法律及治理方面的工作；其轄下新成立的兒童使用社交媒體專責小組今日也召開首次會議。 林定國在會議上重點說明下一階段工作，並指導工作的推展方向。他強調，政府必須在促進人工智能發展和管控相關風險之間取得平衡，以正視和積極的態度應對新挑戰，並因應香港實際情況制訂具針對性和切實可行的方案，為人工智能發展建立既有利於發展，又受到適當規管的法律環境。 專責小組則會統籌相關政策局和部門，檢視未成年人使用社交媒體，包括與人工智能互動所面對的風險，以及有否需要採取更具針對性的應對方法，包括立法和行政措施。 專責小組會廣泛參考國家和其他司法管",
-      "source": "政府新聞網-治安"
-    },
-    {
-      "title": "聖誕假期料逾一千萬人次出入境",
-      "link": "https://www.news.gov.hk/chi/2026/12/20261223/20261223_121216_480.html",
-      "pubDate": "2026-12-22 16:00:00",
-      "description": "政務司司長領導的節慶安排跨部門工作小組今日公布，入境事務處預計，聖誕節元旦假期期間有約1,038萬人次經各海、陸、空管制站進出香港。 入境處與深圳出入境邊防檢查總站等內地部門協商後，預計約883萬人次在假期間經各陸路邊境管制站進出香港。陸路出境高峰期為本月25日星期五，出境人次約76.9萬，而入境高峰期為本月27日星期日，入境人次約74.4萬。 入境處估計，假期期間羅湖管制站、落馬洲支線管制站和深圳灣管制站會非常繁忙，預計每日平均分別約有23萬、20萬和17萬人次出入境。 市民和旅客可瀏覽保安局推出的一站式過關資訊平台「口岸通」，查閱各陸路邊境管制站旅客和私家車過關平均輪候時間，以及港珠澳大橋",
-      "source": "政府新聞網-治安"
-    }
-  ],
-  "scam_is_fallback": false,
-  "unwire_count": 5,
-  "scam_count": 5
+  "updated_at": "2026-12-27 09:15:15",
+  "unwire": [],
+  "scam": [],
+  "scam_is_fallback": true,
+  "unwire_count": 0,
+  "scam_count": 0
 }
