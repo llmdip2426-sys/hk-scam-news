@@ -1,16 +1,8 @@
 {
-  "updated_at": "2027-01-01 10:30:03",
+  "updated_at": "2027-01-02 10:27:52",
   "unwire": [],
-  "scam": [
-    {
-      "title": "警方招募應用程式帳戶遭未經授權登入　涉約540帳戶受影響　網罪科調查起因",
-      "link": "https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261231/s00001/1798727822703/%E8%AD%A6%E6%96%B9%E6%8B%9B%E5%8B%9F%E6%87%89%E7%94%A8%E7%A8%8B%E5%BC%8F%E5%B8%B3%E6%88%B6%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E7%99%BB%E5%85%A5-%E6%B6%89%E7%B4%84540%E5%B8%B3%E6%88%B6%E5%8F%97%E5%BD%B1%E9%9F%BF-%E7%B6%B2%E7%BD%AA%E7%A7%91%E8%AA%BF%E6%9F%A5%E8%B5%B7%E5%9B%A0",
-      "pubDate": "2026-12-31 14:35:41",
-      "description": "再有政府機構發生網安事件，警方指，昨（30日）午發現應用程式「香港警察招募App」有帳戶遭未經授權登入，已展開調查及採取相應跟進措施，初步調查顯示，涉約540個帳戶，警方正逐一聯絡有關帳戶用家。警方又指，網罪科正調查事件，包括追查事件起因及檢視系統保安措施。",
-      "source": "明報即時港聞"
-    }
-  ],
-  "scam_is_fallback": false,
+  "scam": [],
+  "scam_is_fallback": true,
   "unwire_count": 0,
-  "scam_count": 1
+  "scam_count": 0
 }
